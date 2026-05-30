@@ -1,0 +1,4 @@
+interface:
+  display_name: "Obsidian知识流"
+  short_description: "按既有知识库结构处理收件箱、NotebookLM、飞书与原子笔记"
+  default_prompt: "Use $obsidian-ai-pm-knowledge-ops to organize this material into my Obsidian AI PM knowledge workflow."
